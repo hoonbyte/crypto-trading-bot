@@ -1,0 +1,1043 @@
+{
+  "collected_at_kst": "2027-01-02T20:22:44.803121+09:00",
+  "interval": "minute5",
+  "timestamp_convention": "candle_open_time_Asia_Seoul_ISO8601",
+  "universe_source": "upbit_top_30_excl_btc_plus_btc",
+  "survivorship_bias_note": "현재 시점 24시간 거래대금 상위 종목 기준 과거 수집이므로 생존자 편향이 존재합니다.",
+  "data_gap_interpretation": "window_missing/eval_missing은 해당 시간 슬롯에 캔들이 관측되지 않은 수입니다. 업비트의 무체결 봉 생략과 API/수집 누락을 OHLCV만으로 구분할 수 없습니다.",
+  "eval_days": 90,
+  "warmup_days": 2,
+  "min_warmup_bars": 360,
+  "min_price": 100.0,
+  "top_n": 30,
+  "btc_ticker": "KRW-BTC",
+  "export_mtf": true,
+  "window": {
+    "start_ts": "2026-10-02T00:00:00+09:00",
+    "eval_start_ts": "2026-10-04T00:00:00+09:00",
+    "dev_end_ts": "2026-12-02T23:55:00+09:00",
+    "val_start_ts": "2026-12-03T00:00:00+09:00",
+    "end_ts": "2027-01-01T23:55:00+09:00"
+  },
+  "elapsed_minutes": 17.12,
+  "counts": {
+    "requested": 31,
+    "saved": 28,
+    "skipped_valid": 0,
+    "failed": 3
+  },
+  "saved_tickers": [
+    "KRW-BTC",
+    "KRW-XRP",
+    "KRW-USDT",
+    "KRW-ETH",
+    "KRW-NEAR",
+    "KRW-PRL",
+    "KRW-SOL",
+    "KRW-META2",
+    "KRW-ENA",
+    "KRW-FLUID",
+    "KRW-O",
+    "KRW-WLD",
+    "KRW-ONDO",
+    "KRW-SUI",
+    "KRW-RED",
+    "KRW-ADA",
+    "KRW-0G",
+    "KRW-XLM",
+    "KRW-CAP",
+    "KRW-VVV",
+    "KRW-PIEVERSE",
+    "KRW-LINK",
+    "KRW-ALGO",
+    "KRW-TAO",
+    "KRW-ARB",
+    "KRW-WAVES",
+    "KRW-UNI",
+    "KRW-TRUMP"
+  ],
+  "skipped_tickers": [],
+  "failed_tickers": [
+    "KRW-ICNT",
+    "KRW-ON",
+    "KRW-HYPE"
+  ],
+  "universe_snapshot": [
+    {
+      "ticker": "KRW-XRP",
+      "current_price": 978.0,
+      "trade_value_24h": 95966960862.37337
+    },
+    {
+      "ticker": "KRW-USDT",
+      "current_price": 1359.0,
+      "trade_value_24h": 62056660844.67358
+    },
+    {
+      "ticker": "KRW-ETH",
+      "current_price": 2078000.0,
+      "trade_value_24h": 61241179249.61981
+    },
+    {
+      "ticker": "KRW-NEAR",
+      "current_price": 3325.0,
+      "trade_value_24h": 31978127461.65115
+    },
+    {
+      "ticker": "KRW-PRL",
+      "current_price": 101.0,
+      "trade_value_24h": 23786384873.507214
+    },
+    {
+      "ticker": "KRW-SOL",
+      "current_price": 78400.0,
+      "trade_value_24h": 23281349073.910175
+    },
+    {
+      "ticker": "KRW-META2",
+      "current_price": 3162.0,
+      "trade_value_24h": 17713974559.6678
+    },
+    {
+      "ticker": "KRW-ENA",
+      "current_price": 155.0,
+      "trade_value_24h": 17514421286.886856
+    },
+    {
+      "ticker": "KRW-FLUID",
+      "current_price": 1725.0,
+      "trade_value_24h": 16270771342.38746
+    },
+    {
+      "ticker": "KRW-ICNT",
+      "current_price": 320.0,
+      "trade_value_24h": 15782567832.90472
+    },
+    {
+      "ticker": "KRW-O",
+      "current_price": 193.0,
+      "trade_value_24h": 9986751081.037466
+    },
+    {
+      "ticker": "KRW-WLD",
+      "current_price": 298.0,
+      "trade_value_24h": 9196940427.407547
+    },
+    {
+      "ticker": "KRW-ONDO",
+      "current_price": 175.0,
+      "trade_value_24h": 8263692172.967032
+    },
+    {
+      "ticker": "KRW-SUI",
+      "current_price": 710.0,
+      "trade_value_24h": 8170998898.039053
+    },
+    {
+      "ticker": "KRW-RED",
+      "current_price": 131.0,
+      "trade_value_24h": 7752120213.1091385
+    },
+    {
+      "ticker": "KRW-ADA",
+      "current_price": 161.0,
+      "trade_value_24h": 6522438474.500254
+    },
+    {
+      "ticker": "KRW-0G",
+      "current_price": 109.0,
+      "trade_value_24h": 5983640878.485152
+    },
+    {
+      "ticker": "KRW-XLM",
+      "current_price": 140.0,
+      "trade_value_24h": 5628644055.020032
+    },
+    {
+      "ticker": "KRW-CAP",
+      "current_price": 122.0,
+      "trade_value_24h": 4934927888.711066
+    },
+    {
+      "ticker": "KRW-VVV",
+      "current_price": 47630.0,
+      "trade_value_24h": 4436737847.548483
+    },
+    {
+      "ticker": "KRW-PIEVERSE",
+      "current_price": 5945.0,
+      "trade_value_24h": 4281021258.5326133
+    },
+    {
+      "ticker": "KRW-LINK",
+      "current_price": 9650.0,
+      "trade_value_24h": 4219838987.7568517
+    },
+    {
+      "ticker": "KRW-ALGO",
+      "current_price": 145.0,
+      "trade_value_24h": 4044424511.6800523
+    },
+    {
+      "ticker": "KRW-TAO",
+      "current_price": 193900.0,
+      "trade_value_24h": 3665051550.263367
+    },
+    {
+      "ticker": "KRW-ARB",
+      "current_price": 120.0,
+      "trade_value_24h": 3514663275.7420707
+    },
+    {
+      "ticker": "KRW-WAVES",
+      "current_price": 129.0,
+      "trade_value_24h": 3196397198.3210917
+    },
+    {
+      "ticker": "KRW-UNI",
+      "current_price": 6090.0,
+      "trade_value_24h": 2925004302.5121164
+    },
+    {
+      "ticker": "KRW-ON",
+      "current_price": 108.0,
+      "trade_value_24h": 2901701812.6250973
+    },
+    {
+      "ticker": "KRW-TRUMP",
+      "current_price": 948.0,
+      "trade_value_24h": 2713974259.894802
+    },
+    {
+      "ticker": "KRW-HYPE",
+      "current_price": 92500.0,
+      "trade_value_24h": 2659808366.3410134
+    }
+  ],
+  "top_gaps_by_ticker": {
+    "KRW-BTC": [
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-10-19 02:05:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      }
+    ],
+    "KRW-XRP": [
+      {
+        "gap_start": "2026-10-19 02:05:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      },
+      {
+        "gap_start": "2026-11-09 02:05:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      }
+    ],
+    "KRW-USDT": [
+      {
+        "gap_start": "2026-10-19 02:05:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      },
+      {
+        "gap_start": "2026-11-09 02:05:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      }
+    ],
+    "KRW-ETH": [
+      {
+        "gap_start": "2026-10-19 02:05:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      },
+      {
+        "gap_start": "2026-11-09 02:05:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      }
+    ],
+    "KRW-NEAR": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-29 04:40:00+09:00",
+        "gap_end": "2026-11-29 04:45:00+09:00",
+        "missing_bars": 2,
+        "missing_minutes": 10.0
+      },
+      {
+        "gap_start": "2026-10-25 04:50:00+09:00",
+        "gap_end": "2026-10-25 04:50:00+09:00",
+        "missing_bars": 1,
+        "missing_minutes": 5.0
+      },
+      {
+        "gap_start": "2026-11-07 03:20:00+09:00",
+        "gap_end": "2026-11-07 03:20:00+09:00",
+        "missing_bars": 1,
+        "missing_minutes": 5.0
+      }
+    ],
+    "KRW-PRL": [
+      {
+        "gap_start": "2026-10-19 01:30:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 66,
+        "missing_minutes": 330.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-08 02:05:00+09:00",
+        "gap_end": "2026-11-08 04:05:00+09:00",
+        "missing_bars": 25,
+        "missing_minutes": 125.0
+      },
+      {
+        "gap_start": "2026-11-02 01:05:00+09:00",
+        "gap_end": "2026-11-02 02:40:00+09:00",
+        "missing_bars": 20,
+        "missing_minutes": 100.0
+      },
+      {
+        "gap_start": "2026-11-07 02:55:00+09:00",
+        "gap_end": "2026-11-07 04:30:00+09:00",
+        "missing_bars": 20,
+        "missing_minutes": 100.0
+      }
+    ],
+    "KRW-SOL": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:05:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      },
+      {
+        "gap_start": "2026-10-28 03:35:00+09:00",
+        "gap_end": "2026-10-28 03:35:00+09:00",
+        "missing_bars": 1,
+        "missing_minutes": 5.0
+      },
+      {
+        "gap_start": "2026-11-08 03:25:00+09:00",
+        "gap_end": "2026-11-08 03:25:00+09:00",
+        "missing_bars": 1,
+        "missing_minutes": 5.0
+      },
+      {
+        "gap_start": "2026-12-26 03:50:00+09:00",
+        "gap_end": "2026-12-26 03:50:00+09:00",
+        "missing_bars": 1,
+        "missing_minutes": 5.0
+      }
+    ],
+    "KRW-META2": [
+      {
+        "gap_start": "2026-10-19 01:50:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 62,
+        "missing_minutes": 310.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-12 03:05:00+09:00",
+        "gap_end": "2026-11-12 05:10:00+09:00",
+        "missing_bars": 26,
+        "missing_minutes": 130.0
+      },
+      {
+        "gap_start": "2026-11-02 04:45:00+09:00",
+        "gap_end": "2026-11-02 06:25:00+09:00",
+        "missing_bars": 21,
+        "missing_minutes": 105.0
+      },
+      {
+        "gap_start": "2026-11-17 14:20:00+09:00",
+        "gap_end": "2026-11-17 15:55:00+09:00",
+        "missing_bars": 20,
+        "missing_minutes": 100.0
+      }
+    ],
+    "KRW-ENA": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-12-27 05:15:00+09:00",
+        "gap_end": "2026-12-27 05:40:00+09:00",
+        "missing_bars": 6,
+        "missing_minutes": 30.0
+      },
+      {
+        "gap_start": "2026-12-27 04:05:00+09:00",
+        "gap_end": "2026-12-27 04:20:00+09:00",
+        "missing_bars": 4,
+        "missing_minutes": 20.0
+      },
+      {
+        "gap_start": "2026-11-22 02:05:00+09:00",
+        "gap_end": "2026-11-22 02:15:00+09:00",
+        "missing_bars": 3,
+        "missing_minutes": 15.0
+      }
+    ],
+    "KRW-FLUID": [
+      {
+        "gap_start": "2026-10-19 01:30:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 66,
+        "missing_minutes": 330.0
+      },
+      {
+        "gap_start": "2026-11-09 01:55:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 61,
+        "missing_minutes": 305.0
+      },
+      {
+        "gap_start": "2026-11-16 05:35:00+09:00",
+        "gap_end": "2026-11-16 08:10:00+09:00",
+        "missing_bars": 32,
+        "missing_minutes": 160.0
+      },
+      {
+        "gap_start": "2026-11-16 01:55:00+09:00",
+        "gap_end": "2026-11-16 04:20:00+09:00",
+        "missing_bars": 30,
+        "missing_minutes": 150.0
+      },
+      {
+        "gap_start": "2026-11-11 02:40:00+09:00",
+        "gap_end": "2026-11-11 04:55:00+09:00",
+        "missing_bars": 28,
+        "missing_minutes": 140.0
+      }
+    ],
+    "KRW-O": [
+      {
+        "gap_start": "2026-10-19 01:40:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 64,
+        "missing_minutes": 320.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-04 01:55:00+09:00",
+        "gap_end": "2026-11-04 05:05:00+09:00",
+        "missing_bars": 39,
+        "missing_minutes": 195.0
+      },
+      {
+        "gap_start": "2026-11-12 02:25:00+09:00",
+        "gap_end": "2026-11-12 05:30:00+09:00",
+        "missing_bars": 38,
+        "missing_minutes": 190.0
+      },
+      {
+        "gap_start": "2026-11-02 05:05:00+09:00",
+        "gap_end": "2026-11-02 07:50:00+09:00",
+        "missing_bars": 34,
+        "missing_minutes": 170.0
+      }
+    ],
+    "KRW-WLD": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:05:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      },
+      {
+        "gap_start": "2026-12-13 05:15:00+09:00",
+        "gap_end": "2026-12-13 05:40:00+09:00",
+        "missing_bars": 6,
+        "missing_minutes": 30.0
+      },
+      {
+        "gap_start": "2026-11-30 02:40:00+09:00",
+        "gap_end": "2026-11-30 02:55:00+09:00",
+        "missing_bars": 4,
+        "missing_minutes": 20.0
+      },
+      {
+        "gap_start": "2026-12-03 03:45:00+09:00",
+        "gap_end": "2026-12-03 03:55:00+09:00",
+        "missing_bars": 3,
+        "missing_minutes": 15.0
+      }
+    ],
+    "KRW-ONDO": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-23 04:20:00+09:00",
+        "gap_end": "2026-11-23 04:40:00+09:00",
+        "missing_bars": 5,
+        "missing_minutes": 25.0
+      },
+      {
+        "gap_start": "2026-11-01 03:55:00+09:00",
+        "gap_end": "2026-11-01 04:00:00+09:00",
+        "missing_bars": 2,
+        "missing_minutes": 10.0
+      },
+      {
+        "gap_start": "2026-11-23 03:50:00+09:00",
+        "gap_end": "2026-11-23 03:55:00+09:00",
+        "missing_bars": 2,
+        "missing_minutes": 10.0
+      }
+    ],
+    "KRW-SUI": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-12-26 05:55:00+09:00",
+        "gap_end": "2026-12-26 06:10:00+09:00",
+        "missing_bars": 4,
+        "missing_minutes": 20.0
+      },
+      {
+        "gap_start": "2026-11-23 03:45:00+09:00",
+        "gap_end": "2026-11-23 03:55:00+09:00",
+        "missing_bars": 3,
+        "missing_minutes": 15.0
+      },
+      {
+        "gap_start": "2026-12-13 05:40:00+09:00",
+        "gap_end": "2026-12-13 05:50:00+09:00",
+        "missing_bars": 3,
+        "missing_minutes": 15.0
+      }
+    ],
+    "KRW-RED": [
+      {
+        "gap_start": "2026-10-19 01:40:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 64,
+        "missing_minutes": 320.0
+      },
+      {
+        "gap_start": "2026-11-09 01:55:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 61,
+        "missing_minutes": 305.0
+      },
+      {
+        "gap_start": "2026-12-03 01:50:00+09:00",
+        "gap_end": "2026-12-03 05:25:00+09:00",
+        "missing_bars": 44,
+        "missing_minutes": 220.0
+      },
+      {
+        "gap_start": "2026-12-29 01:35:00+09:00",
+        "gap_end": "2026-12-29 05:05:00+09:00",
+        "missing_bars": 43,
+        "missing_minutes": 215.0
+      },
+      {
+        "gap_start": "2026-11-20 02:10:00+09:00",
+        "gap_end": "2026-11-20 05:30:00+09:00",
+        "missing_bars": 41,
+        "missing_minutes": 205.0
+      }
+    ],
+    "KRW-ADA": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-23 03:10:00+09:00",
+        "gap_end": "2026-11-23 03:30:00+09:00",
+        "missing_bars": 5,
+        "missing_minutes": 25.0
+      },
+      {
+        "gap_start": "2026-12-14 02:20:00+09:00",
+        "gap_end": "2026-12-14 02:40:00+09:00",
+        "missing_bars": 5,
+        "missing_minutes": 25.0
+      },
+      {
+        "gap_start": "2026-10-18 04:45:00+09:00",
+        "gap_end": "2026-10-18 05:00:00+09:00",
+        "missing_bars": 4,
+        "missing_minutes": 20.0
+      }
+    ],
+    "KRW-0G": [
+      {
+        "gap_start": "2026-10-19 01:50:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 62,
+        "missing_minutes": 310.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-08 06:30:00+09:00",
+        "gap_end": "2026-11-08 08:15:00+09:00",
+        "missing_bars": 22,
+        "missing_minutes": 110.0
+      },
+      {
+        "gap_start": "2027-01-01 06:15:00+09:00",
+        "gap_end": "2027-01-01 07:50:00+09:00",
+        "missing_bars": 20,
+        "missing_minutes": 100.0
+      },
+      {
+        "gap_start": "2026-12-02 03:10:00+09:00",
+        "gap_end": "2026-12-02 04:35:00+09:00",
+        "missing_bars": 18,
+        "missing_minutes": 90.0
+      }
+    ],
+    "KRW-XLM": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:05:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      },
+      {
+        "gap_start": "2026-12-24 04:35:00+09:00",
+        "gap_end": "2026-12-24 04:50:00+09:00",
+        "missing_bars": 4,
+        "missing_minutes": 20.0
+      },
+      {
+        "gap_start": "2026-11-18 05:30:00+09:00",
+        "gap_end": "2026-11-18 05:40:00+09:00",
+        "missing_bars": 3,
+        "missing_minutes": 15.0
+      },
+      {
+        "gap_start": "2026-11-19 03:25:00+09:00",
+        "gap_end": "2026-11-19 03:35:00+09:00",
+        "missing_bars": 3,
+        "missing_minutes": 15.0
+      }
+    ],
+    "KRW-CAP": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-12-09 06:35:00+09:00",
+        "gap_end": "2026-12-09 08:00:00+09:00",
+        "missing_bars": 18,
+        "missing_minutes": 90.0
+      },
+      {
+        "gap_start": "2026-11-30 00:30:00+09:00",
+        "gap_end": "2026-11-30 01:35:00+09:00",
+        "missing_bars": 14,
+        "missing_minutes": 70.0
+      },
+      {
+        "gap_start": "2026-12-09 02:10:00+09:00",
+        "gap_end": "2026-12-09 03:10:00+09:00",
+        "missing_bars": 13,
+        "missing_minutes": 65.0
+      }
+    ],
+    "KRW-VVV": [
+      {
+        "gap_start": "2026-10-19 01:55:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 61,
+        "missing_minutes": 305.0
+      },
+      {
+        "gap_start": "2026-11-09 01:55:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 61,
+        "missing_minutes": 305.0
+      },
+      {
+        "gap_start": "2026-10-18 05:05:00+09:00",
+        "gap_end": "2026-10-18 06:15:00+09:00",
+        "missing_bars": 15,
+        "missing_minutes": 75.0
+      },
+      {
+        "gap_start": "2026-11-02 02:00:00+09:00",
+        "gap_end": "2026-11-02 02:50:00+09:00",
+        "missing_bars": 11,
+        "missing_minutes": 55.0
+      },
+      {
+        "gap_start": "2026-11-02 05:20:00+09:00",
+        "gap_end": "2026-11-02 06:05:00+09:00",
+        "missing_bars": 10,
+        "missing_minutes": 50.0
+      }
+    ],
+    "KRW-PIEVERSE": [
+      {
+        "gap_start": "2026-10-19 01:50:00+09:00",
+        "gap_end": "2026-10-19 07:00:00+09:00",
+        "missing_bars": 63,
+        "missing_minutes": 315.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-10-27 03:55:00+09:00",
+        "gap_end": "2026-10-27 06:45:00+09:00",
+        "missing_bars": 35,
+        "missing_minutes": 175.0
+      },
+      {
+        "gap_start": "2026-10-25 03:20:00+09:00",
+        "gap_end": "2026-10-25 05:10:00+09:00",
+        "missing_bars": 23,
+        "missing_minutes": 115.0
+      },
+      {
+        "gap_start": "2026-11-01 04:25:00+09:00",
+        "gap_end": "2026-11-01 06:05:00+09:00",
+        "missing_bars": 21,
+        "missing_minutes": 105.0
+      }
+    ],
+    "KRW-LINK": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-14 05:05:00+09:00",
+        "gap_end": "2026-11-14 05:20:00+09:00",
+        "missing_bars": 4,
+        "missing_minutes": 20.0
+      },
+      {
+        "gap_start": "2026-11-25 04:30:00+09:00",
+        "gap_end": "2026-11-25 04:45:00+09:00",
+        "missing_bars": 4,
+        "missing_minutes": 20.0
+      },
+      {
+        "gap_start": "2026-12-23 02:35:00+09:00",
+        "gap_end": "2026-12-23 02:50:00+09:00",
+        "missing_bars": 4,
+        "missing_minutes": 20.0
+      }
+    ],
+    "KRW-ALGO": [
+      {
+        "gap_start": "2026-10-19 01:55:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 61,
+        "missing_minutes": 305.0
+      },
+      {
+        "gap_start": "2026-11-09 01:55:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 61,
+        "missing_minutes": 305.0
+      },
+      {
+        "gap_start": "2026-11-10 05:00:00+09:00",
+        "gap_end": "2026-11-10 06:05:00+09:00",
+        "missing_bars": 14,
+        "missing_minutes": 70.0
+      },
+      {
+        "gap_start": "2026-11-17 00:45:00+09:00",
+        "gap_end": "2026-11-17 01:50:00+09:00",
+        "missing_bars": 14,
+        "missing_minutes": 70.0
+      },
+      {
+        "gap_start": "2026-11-19 04:25:00+09:00",
+        "gap_end": "2026-11-19 05:20:00+09:00",
+        "missing_bars": 12,
+        "missing_minutes": 60.0
+      }
+    ],
+    "KRW-TAO": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-12-14 04:00:00+09:00",
+        "gap_end": "2026-12-14 05:30:00+09:00",
+        "missing_bars": 19,
+        "missing_minutes": 95.0
+      },
+      {
+        "gap_start": "2026-11-29 12:05:00+09:00",
+        "gap_end": "2026-11-29 13:15:00+09:00",
+        "missing_bars": 15,
+        "missing_minutes": 75.0
+      },
+      {
+        "gap_start": "2026-11-17 03:45:00+09:00",
+        "gap_end": "2026-11-17 04:50:00+09:00",
+        "missing_bars": 14,
+        "missing_minutes": 70.0
+      }
+    ],
+    "KRW-ARB": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-12-14 02:25:00+09:00",
+        "gap_end": "2026-12-14 03:35:00+09:00",
+        "missing_bars": 15,
+        "missing_minutes": 75.0
+      },
+      {
+        "gap_start": "2026-11-29 04:05:00+09:00",
+        "gap_end": "2026-11-29 04:55:00+09:00",
+        "missing_bars": 11,
+        "missing_minutes": 55.0
+      },
+      {
+        "gap_start": "2026-11-28 04:35:00+09:00",
+        "gap_end": "2026-11-28 05:15:00+09:00",
+        "missing_bars": 9,
+        "missing_minutes": 45.0
+      }
+    ],
+    "KRW-WAVES": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 07:00:00+09:00",
+        "missing_bars": 61,
+        "missing_minutes": 305.0
+      },
+      {
+        "gap_start": "2026-11-09 01:55:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 61,
+        "missing_minutes": 305.0
+      },
+      {
+        "gap_start": "2026-10-31 01:45:00+09:00",
+        "gap_end": "2026-10-31 03:15:00+09:00",
+        "missing_bars": 19,
+        "missing_minutes": 95.0
+      },
+      {
+        "gap_start": "2026-12-09 03:15:00+09:00",
+        "gap_end": "2026-12-09 04:40:00+09:00",
+        "missing_bars": 18,
+        "missing_minutes": 90.0
+      },
+      {
+        "gap_start": "2026-11-22 02:45:00+09:00",
+        "gap_end": "2026-11-22 04:05:00+09:00",
+        "missing_bars": 17,
+        "missing_minutes": 85.0
+      }
+    ],
+    "KRW-UNI": [
+      {
+        "gap_start": "2026-10-19 02:00:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-11-09 02:00:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 60,
+        "missing_minutes": 300.0
+      },
+      {
+        "gap_start": "2026-12-14 04:20:00+09:00",
+        "gap_end": "2026-12-14 04:55:00+09:00",
+        "missing_bars": 8,
+        "missing_minutes": 40.0
+      },
+      {
+        "gap_start": "2026-12-26 03:30:00+09:00",
+        "gap_end": "2026-12-26 04:05:00+09:00",
+        "missing_bars": 8,
+        "missing_minutes": 40.0
+      },
+      {
+        "gap_start": "2026-12-16 02:20:00+09:00",
+        "gap_end": "2026-12-16 02:50:00+09:00",
+        "missing_bars": 7,
+        "missing_minutes": 35.0
+      }
+    ],
+    "KRW-TRUMP": [
+      {
+        "gap_start": "2026-10-19 02:05:00+09:00",
+        "gap_end": "2026-10-19 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      },
+      {
+        "gap_start": "2026-11-09 02:05:00+09:00",
+        "gap_end": "2026-11-09 06:55:00+09:00",
+        "missing_bars": 59,
+        "missing_minutes": 295.0
+      },
+      {
+        "gap_start": "2026-12-26 04:10:00+09:00",
+        "gap_end": "2026-12-26 04:55:00+09:00",
+        "missing_bars": 10,
+        "missing_minutes": 50.0
+      },
+      {
+        "gap_start": "2026-11-28 03:20:00+09:00",
+        "gap_end": "2026-11-28 03:55:00+09:00",
+        "missing_bars": 8,
+        "missing_minutes": 40.0
+      },
+      {
+        "gap_start": "2026-11-23 04:20:00+09:00",
+        "gap_end": "2026-11-23 04:40:00+09:00",
+        "missing_bars": 5,
+        "missing_minutes": 25.0
+      }
+    ]
+  }
+}
