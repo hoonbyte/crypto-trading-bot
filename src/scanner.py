@@ -13,9 +13,14 @@ def get_top_volume_tickers(
     """
     업비트 KRW 마켓 전체 종목의 현재가와 24시간 거래대금을 일괄 조회한 뒤,
     현재가 min_price 이상이면서 거래대금 상위 limit개 종목을 반환합니다.
-    (Fail-Fast + 일시적 오류 재시도)
+    (Fail-Fast + 일시적 오류 재시도 + 응답 구조 검증)
     """
-    all_tickers = pyupbit.get_tickers(fiat="KRW")
+    try:
+        all_tickers = pyupbit.get_tickers(fiat="KRW")
+    except Exception as e:
+        print(f"[오류] KRW 마켓 종목 목록 조회 예외: {e}")
+        return []
+
     if not all_tickers:
         print("[오류] KRW 마켓 종목 목록 조회 실패")
         return []
@@ -33,7 +38,10 @@ def get_top_volume_tickers(
             try:
                 resp = requests.get(url, params=params, timeout=5)
                 resp.raise_for_status()
-                response_data = resp.json()
+                data = resp.json()
+                if not isinstance(data, list):
+                    raise ValueError(f"예상치 못한 응답 형식: {type(data).__name__}")
+                response_data = data
                 break
             except (requests.RequestException, ValueError) as e:
                 print(
@@ -48,17 +56,24 @@ def get_top_volume_tickers(
             return []
 
         for item in response_data:
-            current_price = float(item.get("trade_price", 0.0))
-            acc_trade_price_24h = float(item.get("acc_trade_price_24h", 0.0))
+            if not isinstance(item, dict):
+                continue
+            ticker = item.get("market")
+            trade_price = item.get("trade_price")
+            acc_trade_price_24h = item.get("acc_trade_price_24h")
+            if ticker is None or trade_price is None or acc_trade_price_24h is None:
+                continue
 
+            current_price = float(trade_price)
+            trade_value_24h = float(acc_trade_price_24h)
             if current_price < min_price:
                 continue
 
             market_data.append(
                 {
-                    "ticker": item["market"],
+                    "ticker": ticker,
                     "current_price": current_price,
-                    "trade_value_24h": acc_trade_price_24h,
+                    "trade_value_24h": trade_value_24h,
                 }
             )
         time.sleep(0.12)
@@ -68,18 +83,21 @@ def get_top_volume_tickers(
 
 
 def get_orderbook_spread_pct(ticker: str) -> float | None:
-    """특정 종목의 최우선 매도/매수 호가 스프레드(%)를 계산합니다."""
+    """특정 종목의 최우선 매도/매수 호가 스프레드(%)를 중간가 기준으로 계산합니다."""
     try:
         ob = pyupbit.get_orderbook(ticker)
         if not ob or not ob.get("orderbook_units"):
+            print(f"[호가 조회 오류] {ticker}: 비어 있는 호가 데이터")
             return None
         top_unit = ob["orderbook_units"][0]
-        ask_price = float(top_unit["ask_price"])  # 최우선 매도가
-        bid_price = float(top_unit["bid_price"])  # 최우선 매수가
-        if bid_price <= 0:
+        ask_price = float(top_unit["ask_price"])
+        bid_price = float(top_unit["bid_price"])
+        if bid_price <= 0 or ask_price <= 0:
             return None
-        return ((ask_price - bid_price) / bid_price) * 100
-    except Exception:
+        mid_price = (ask_price + bid_price) / 2
+        return ((ask_price - bid_price) / mid_price) * 100
+    except Exception as e:
+        print(f"[호가 조회 오류] {ticker}: {e}")
         return None
 
 
@@ -102,8 +120,12 @@ def calculate_atr(df: pd.DataFrame, period: int = 14) -> float:
 
 
 def check_btc_market_safe(drop_limit_pct: float = -1.0) -> tuple[bool, str]:
-    """BTC 최근 5분 / 15분 급락 여부 확인"""
-    df = pyupbit.get_ohlcv("KRW-BTC", interval="minute5", count=10)
+    """BTC 최근 5분 / 15분 급락 여부 확인 (조회 실패 시 안전하게 False 반환)"""
+    try:
+        df = pyupbit.get_ohlcv("KRW-BTC", interval="minute5", count=10)
+    except Exception as e:
+        return False, f"BTC 데이터 조회 예외: {e}"
+
     if df is None or len(df) < 5:
         return False, "BTC 데이터 조회 실패"
 
@@ -126,7 +148,12 @@ def analyze_ticker(
     max_spread_pct: float = 0.30,
 ) -> dict | None:
     """단일 코인에 대해 V2.3 진입 신호 조건을 검사합니다."""
-    df = pyupbit.get_ohlcv(ticker, interval="minute5", count=40)
+    try:
+        df = pyupbit.get_ohlcv(ticker, interval="minute5", count=40)
+    except Exception as e:
+        print(f"[캔들 조회 오류] {ticker}: {e}")
+        return None
+
     if df is None or len(df) < 25:
         return None
 
@@ -188,7 +215,7 @@ def scan_market(limit: int = 30, min_price: float = 100.0) -> tuple[list[dict], 
     is_safe, msg = check_btc_market_safe()
     print(f"[시장 상태] {msg}")
     if not is_safe:
-        print("[중단] BTC 급락으로 신규 매수 탐색을 건너뜁니다.")
+        print("[중단] BTC 급락 또는 조회 오류로 신규 매수 탐색을 건너뜁니다.")
         return [], []
 
     print(
@@ -235,8 +262,9 @@ if __name__ == "__main__":
     print("\n--- [참고] 거래량 배수 상위 5개 (조건 미달 포함) ---")
     for item in all_results[:5]:
         bull_str = "양봉" if item["is_bullish"] else "음봉"
+        spread_str = f"{item['spread_pct']}%" if item["spread_pct"] is not None else "미조회"
         print(
             f"- {item['ticker']} ({bull_str}) | 거래량: {item['vol_ratio']}배 | "
             f"몸통: {item['body_ratio']}% | 윗꼬리: {item['upper_wick_ratio']}% | "
-            f"ATR(14): {item['atr_14']}"
+            f"스프레드: {spread_str} | ATR(14): {item['atr_14']}"
         )
